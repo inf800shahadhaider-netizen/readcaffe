@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>كافيه بن رضا علوان - اتصل بنا</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600&display=swap">
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">☕️ كافيه بن رضا علوان</a>
+    <button id="menu-btn" type="button" aria-label="فتح القائمة">☰</button>
+    <nav id="menu"><ul>
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="menu.html">المنيو</a></li>
+      <li><a href="about.html">من نحن</a></li>
+      <li><a href="contant.html" class="active">اتصل بنا</a></li>
+    </ul></nav>
+  </header>
+  <main>
+    <h1>اتصل بنا</h1>
+    <section>
+      <h2>معلومات الاتصال</h2>
+      <address class="info-grid">
+        <div class="info-item"><span>📍</span><h3>العنوان</h3><p>عرصات الهندية، الكرادة، بغداد، العراق</p></div>
+        <div class="info-item"><span>📞</span><h3>الهاتف</h3><p><a dir="ltr" href="tel:+9647827941159">+964 782 794 1159</a></p></div>
+        <div class="info-item"><span>✉️</span><h3>البريد</h3><p><a href="mailto:support@ridhaalwancoffee.com">support@ridhaalwancoffee.com</a></p></div>
+        <div class="info-item"><span>🌐</span><h3>الموقع</h3><p><a href="https://ridhaalwancoffee.com" target="_blank" rel="noopener">ridhaalwancoffee.com</a></p></div>
+      </address>
+      <div class="actions">
+        <a class="btn" href="tel:+9647827941159">📞 اتصل الآن</a>
+        <a class="btn dark" href="https://wa.me/9647827941159" target="_blank" rel="noopener">💬 واتساب</a>
+        <a class="btn dark" href="https://www.google.com/maps/search/?api=1&amp;query=Ridha+Alwan+Coffee+Karrada+Baghdad" target="_blank" rel="noopener">🗺 الخريطة</a>
+      </div>
+    </section>
+    <section>
+      <h2>أرسل لنا رسالة</h2>
+      <form id="contact-form" action="#" method="get" novalidate>
+        <label for="name">الاسم:</label>
+        <input type="text" id="name" name="name">
+        <label for="email">البريد الإلكتروني:</label>
+        <input type="email" id="email" name="email">
+        <label for="subject">الموضوع:</label>
+        <input type="text" id="subject" name="subject">
+        <label for="message">الرسالة:</label>
+        <textarea id="message" name="message" rows="5"></textarea>
+        <button type="submit">إرسال</button>
+        <p id="msg" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer><p><small>&copy; 2026 كافيه بن رضا علوان | الكرادة، بغداد | +964 782 794 1159</small></p></footer>
+  <script src="java/java.js"></script>
+</body>
+</html>
